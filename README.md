@@ -5,6 +5,8 @@ Tbilisi, Georgia · Fourth-year Information Technology student at BTU
 
 [Portfolio & gameplay videos](https://nika-cherkezishvili-portfolio.cuteaphid128.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/nika-cherkezishvili-b75922405/) · [Project case studies](https://github.com/nikacherkezishvili40-alt/game-development-portfolio)
 
+**[Watch my 72-second game development showreel](https://nika-cherkezishvili-portfolio.cuteaphid128.chatgpt.site/showreel.html)** — five playable games, original mechanics and AI-assisted production.
+
 I turn gameplay concepts into playable interactive experiences using an AI-assisted production workflow. In seven months of independent development in 2026, I created five playable Roblox games, including four in approximately two weeks. I lead concept design, requirements, decision-making, experimentation, integration and testing, using AI for implementation and asset generation.
 
 ## Selected work
